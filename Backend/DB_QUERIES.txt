@@ -1,0 +1,10 @@
+Create DataBase  = create database product_orders;
+
+create Table = 
+	CREATE TABLE products (
+  		`id` int NOT NULL AUTO_INCREMENT,
+  		`product` varchar(30) DEFAULT NULL,
+  		`qty` varchar(255) DEFAULT NULL,
+  		`name` varchar(255) DEFAULT NULL,
+  		PRIMARY KEY (`id`)
+	);
